@@ -2,11 +2,11 @@
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!;+I'm+Tiran+Vitharana!;" />
 </h1>
-<h3 align="center">A passionate software developer</h3>
+<h3 align="center">A passionate software Engineer</h3>
 <br/>
  
 <div align="center"> 
-  <p>I'm an undergraduate at the Department of Computer Science and Engineering, University of Moratuwa. My key areas of expertise include Web development, Game development, Graphic designing, etc.</p>
+  <p>I'm an undergraduate at the Department of Computer Science and Engineering, University of Moratuwa. My key areas of expertise include Full-stack Web development, Cloud Computing, Game development, Graphic designing, etc.</p>
 </div>
  <hr/>
  
